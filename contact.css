@@ -1,0 +1,239 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+    background: #F8F9FA;
+    color: #212529;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background: white;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+    color: #0D6EFD;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: #212529;
+    /* font-weight: 600; */
+}
+
+nav a:hover {
+    color: #0D6EFD;
+}
+
+nav a.active {
+    color: #0D6EFD;
+    font-weight: bold;
+    border-bottom: 2px solid #0D6EFD;
+}
+
+/* ================= HERO ================= */
+.hero {
+    background: linear-gradient(135deg, #0D6EFD, #20C997);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    font-family: "Poppins", sans-serif;
+}
+
+/* ================= DESCRIPTION ================= */
+.contact-description {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.contact-description h2 {
+    color: #0D6EFD;
+    margin-bottom: 15px;
+    font-family: "Poppins", sans-serif;
+}
+
+/* ================= CONTACT SECTION ================= */
+.contact {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px;
+    padding: 80px 8%;
+    background: #F8F9FA;
+    flex-wrap: wrap;
+    min-height: 600px;
+}
+
+/* ================= FORM (HALF SCREEN + CENTER) ================= */
+form {
+    width: 45%;
+    min-width: 320px;
+    background: #ffffff;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* INPUT FIELDS */
+input, textarea {
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+    background: #F8F9FA;
+}
+
+/* FOCUS EFFECT */
+input:focus,
+textarea:focus {
+    border-color: #0D6EFD;
+    box-shadow: 0 0 10px rgba(13,110,253,0.25);
+    background: white;
+}
+
+/* TEXTAREA */
+textarea {
+    min-height: 150px;
+    resize: none;
+}
+
+/* BUTTON */
+button {
+    padding: 14px;
+    border: none;
+    background: linear-gradient(135deg, #0D6EFD, #20C997);
+    color: white;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* BUTTON HOVER */
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(13,110,253,0.3);
+}
+
+/* ================= INFO BOX ================= */
+.info {
+    width: 40%;
+    min-width: 280px;
+    background: white;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    justify-content: center;
+}
+
+.info p {
+    font-size: 18px;
+    color: #212529;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-weight: 500;
+    transition: 0.3s;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.info p:hover {
+    background: #F8F9FA;
+    color: #0D6EFD;
+    transform: translateX(5px);
+}
+
+/* MAP */
+.map {
+    margin-top: 15px;
+    height: 160px;
+    background: #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+}
+
+/* ================= CTA ================= */
+.cta {
+    background: linear-gradient(135deg, #0D6EFD, #20C997);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.cta .btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 14px 28px;
+    background: white;
+    color: #0D6EFD;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.cta .btn:hover {
+    background: #20C997;
+    color: white;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #212529;
+    color: white;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .form-box,
+    .info-box {
+        width: 100%;
+    }
+
+    .contact-container {
+        flex-direction: column;
+    }
+}
